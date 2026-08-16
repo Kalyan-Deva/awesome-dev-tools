@@ -73,6 +73,7 @@ If you want to contribute, feel free to open a PR!
 ---
 
 ## 💻 Terminals, Shells & CLI Tools
+- [Agent QA](https://github.com/vostride/agent-qa) — Source-available agentic QA CLI and MCP server for natural-language web and mobile testing
 - [Alacritty](https://alacritty.org/) — GPU-accelerated terminal emulator  
 - [aminal](https://github.com/liamg/aminal) — Modern terminal emulator (experimental)  
 - [Babun](http://babun.github.io/) — Windows shell with Cygwin (deprecated)  
